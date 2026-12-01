@@ -27,7 +27,8 @@ Rules for the line:
 
 - Use plain wording that matches the crate's own description. Do not add claims, comparisons or ratings.
 - No marketing language, superlatives, exclamation marks, emoji or em dashes.
-- Use the crate owner's crates.io login in the "By" part.
+- Use the owner of the crate's repository in the "By" part.
+- Mail has two groups: crates that work with any mail server, and drivers for one provider.
 
 If no section fits, add the crate to "Other" and say so in the pull request.
 

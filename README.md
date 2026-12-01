@@ -34,89 +34,94 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 
 ## Mail
 
-- [lettermint-laravel](https://crates.io/crates/lettermint-laravel) - Lettermint driver: send email, use the Lettermint API and receive verified webhooks. [Repository](https://github.com/lettermint/lettermint-laravel-rust). By bjarn.
+### Any mail server
+
 - [smtp-for-laravel](https://crates.io/crates/smtp-for-laravel) - SMTP mail transport: send through any SMTP server. [Repository](https://github.com/teneo-be/smtp-for-laravel). By teneo-be.
-- [spatie-laravel-mailcoach-mailer](https://crates.io/crates/spatie-laravel-mailcoach-mailer) - Send transactional email using Mailcoach. [Repository](https://github.com/spatie/laravel-mailcoach-mailer-rust). By freekmurze.
-- [spatie-laravel-mailcoach-sdk](https://crates.io/crates/spatie-laravel-mailcoach-sdk) - Work with the Mailcoach API. [Repository](https://github.com/spatie/laravel-mailcoach-sdk-rust). By freekmurze.
+
+### Provider drivers
+
+- [lettermint-laravel](https://crates.io/crates/lettermint-laravel) - Lettermint driver: send email, use the Lettermint API and receive verified webhooks. [Repository](https://github.com/lettermint/lettermint-laravel-rust). By lettermint.
+- [spatie-laravel-mailcoach-mailer](https://crates.io/crates/spatie-laravel-mailcoach-mailer) - Send transactional email using Mailcoach. [Repository](https://github.com/spatie/laravel-mailcoach-mailer-rust). By spatie.
+- [spatie-laravel-mailcoach-sdk](https://crates.io/crates/spatie-laravel-mailcoach-sdk) - Work with the Mailcoach API. [Repository](https://github.com/spatie/laravel-mailcoach-sdk-rust). By spatie.
 
 ## Notifications and messaging
 
-- [spatie-laravel-webhook-client](https://crates.io/crates/spatie-laravel-webhook-client) - Receive webhooks. [Repository](https://github.com/spatie/laravel-webhook-client-rust). By freekmurze.
-- [spatie-laravel-webhook-server](https://crates.io/crates/spatie-laravel-webhook-server) - Send signed webhooks. [Repository](https://github.com/spatie/laravel-webhook-server-rust). By freekmurze.
+- [spatie-laravel-webhook-client](https://crates.io/crates/spatie-laravel-webhook-client) - Receive webhooks. [Repository](https://github.com/spatie/laravel-webhook-client-rust). By spatie.
+- [spatie-laravel-webhook-server](https://crates.io/crates/spatie-laravel-webhook-server) - Send signed webhooks. [Repository](https://github.com/spatie/laravel-webhook-server-rust). By spatie.
 
 ## Database and models
 
-- [laravel-cross-model-search](https://crates.io/crates/laravel-cross-model-search) - Search several models at once and get one ordered, paginated list of mixed models. [Repository](https://github.com/protonemedia/laravel-rust-cross-model-search). By pascalbaljet.
+- [laravel-cross-model-search](https://crates.io/crates/laravel-cross-model-search) - Search several models at once and get one ordered, paginated list of mixed models. [Repository](https://github.com/protonemedia/laravel-rust-cross-model-search). By protonemedia.
 - [laravel-money](https://crates.io/crates/laravel-money) - A currency-safe Money type with database columns, validation and template formatting. [Repository](https://github.com/RanaMoizHaider/laravel-money). By RanaMoizHaider.
 - [laravel-mongodb](https://crates.io/crates/laravel-mongodb) - MongoDB documents, a typed query builder, and cache, session, queue, auth and validation drivers. [Repository](https://github.com/lewislewin/laravel-mongodb). By lewislewin.
-- [spatie-laravel-activitylog](https://crates.io/crates/spatie-laravel-activitylog) - Record application activities and model changes. [Repository](https://github.com/spatie/laravel-activitylog-rust). By freekmurze.
-- [spatie-laravel-backup](https://crates.io/crates/spatie-laravel-backup) - Back up application files and databases, clean old backups and monitor their health. [Repository](https://github.com/spatie/laravel-backup-rust). By freekmurze.
-- [spatie-laravel-query-builder](https://crates.io/crates/spatie-laravel-query-builder) - Allowlisted request filters, sorts, includes and sparse fields for relational models. [Repository](https://github.com/spatie/laravel-query-builder-rust). By freekmurze.
-- [spatie-laravel-tags](https://crates.io/crates/spatie-laravel-tags) - Add tags to your models. [Repository](https://github.com/spatie/laravel-tags-rust). By freekmurze.
-- [spatie-laravel-translatable](https://crates.io/crates/spatie-laravel-translatable) - JSON-backed model translations. [Repository](https://github.com/spatie/laravel-translatable-rust). By freekmurze.
+- [spatie-laravel-activitylog](https://crates.io/crates/spatie-laravel-activitylog) - Record application activities and model changes. [Repository](https://github.com/spatie/laravel-activitylog-rust). By spatie.
+- [spatie-laravel-backup](https://crates.io/crates/spatie-laravel-backup) - Back up application files and databases, clean old backups and monitor their health. [Repository](https://github.com/spatie/laravel-backup-rust). By spatie.
+- [spatie-laravel-query-builder](https://crates.io/crates/spatie-laravel-query-builder) - Allowlisted request filters, sorts, includes and sparse fields for relational models. [Repository](https://github.com/spatie/laravel-query-builder-rust). By spatie.
+- [spatie-laravel-tags](https://crates.io/crates/spatie-laravel-tags) - Add tags to your models. [Repository](https://github.com/spatie/laravel-tags-rust). By spatie.
+- [spatie-laravel-translatable](https://crates.io/crates/spatie-laravel-translatable) - JSON-backed model translations. [Repository](https://github.com/spatie/laravel-translatable-rust). By spatie.
 
 ## Auth and security
 
-- [laravel-cloudflare-zero-trust](https://crates.io/crates/laravel-cloudflare-zero-trust) - Cloudflare Access (Zero Trust) authentication. [Repository](https://github.com/returnearly/laravel-rust-cloudflare-zero-trust). By tomschlick.
+- [laravel-cloudflare-zero-trust](https://crates.io/crates/laravel-cloudflare-zero-trust) - Cloudflare Access (Zero Trust) authentication. [Repository](https://github.com/returnearly/laravel-rust-cloudflare-zero-trust). By returnearly.
 - [laravel-rust-disposable-email](https://crates.io/crates/laravel-rust-disposable-email) - Detect and block disposable email addresses. [Repository](https://github.com/eramitgupta/laravel-rust-disposable-email). By eramitgupta.
-- [laravel-rust-pbac](https://crates.io/crates/laravel-rust-pbac) - Policy-based access control: roles, permissions, organisation-scoped authorization and decision traces. [Repository](https://github.com/kirchDev/laravel-rust-pbac). By TitusKirch.
-- [laravel-xss-protection](https://crates.io/crates/laravel-xss-protection) - Middleware that sanitizes request input against cross-site scripting. [Repository](https://github.com/protonemedia/laravel-rust-xss-protection). By pascalbaljet.
-- [spatie-laravel-honeypot](https://crates.io/crates/spatie-laravel-honeypot) - Prevent spam submitted through forms. [Repository](https://github.com/spatie/laravel-honeypot-rust). By freekmurze.
-- [spatie-laravel-permission](https://crates.io/crates/spatie-laravel-permission) - Associate users with roles and permissions. [Repository](https://github.com/spatie/laravel-permission-rust). By freekmurze.
-- [spatie-laravel-suspicious-login](https://crates.io/crates/spatie-laravel-suspicious-login) - Detect unusual logins and warn your users. [Repository](https://github.com/spatie/laravel-suspicious-login-rust). By freekmurze.
+- [laravel-rust-pbac](https://crates.io/crates/laravel-rust-pbac) - Policy-based access control: roles, permissions, organisation-scoped authorization and decision traces. [Repository](https://github.com/kirchDev/laravel-rust-pbac). By kirchDev.
+- [laravel-xss-protection](https://crates.io/crates/laravel-xss-protection) - Middleware that sanitizes request input against cross-site scripting. [Repository](https://github.com/protonemedia/laravel-rust-xss-protection). By protonemedia.
+- [spatie-laravel-honeypot](https://crates.io/crates/spatie-laravel-honeypot) - Prevent spam submitted through forms. [Repository](https://github.com/spatie/laravel-honeypot-rust). By spatie.
+- [spatie-laravel-permission](https://crates.io/crates/spatie-laravel-permission) - Associate users with roles and permissions. [Repository](https://github.com/spatie/laravel-permission-rust). By spatie.
+- [spatie-laravel-suspicious-login](https://crates.io/crates/spatie-laravel-suspicious-login) - Detect unusual logins and warn your users. [Repository](https://github.com/spatie/laravel-suspicious-login-rust). By spatie.
 
 ## Payments
 
-- [spatie-laravel-stripe-webhooks](https://crates.io/crates/spatie-laravel-stripe-webhooks) - Handle Stripe webhooks. [Repository](https://github.com/spatie/laravel-stripe-webhooks-rust). By freekmurze.
-- [vatly-laravel-rust](https://crates.io/crates/vatly-laravel-rust) - Vatly billing: a service provider, database-backed billing records, a verified webhook route and a Billable trait. [Repository](https://github.com/vatly/vatly-rust). By sandervanhooft.
+- [spatie-laravel-stripe-webhooks](https://crates.io/crates/spatie-laravel-stripe-webhooks) - Handle Stripe webhooks. [Repository](https://github.com/spatie/laravel-stripe-webhooks-rust). By spatie.
+- [vatly-laravel-rust](https://crates.io/crates/vatly-laravel-rust) - Vatly billing: a service provider, database-backed billing records, a verified webhook route and a Billable trait. [Repository](https://github.com/vatly/vatly-rust). By vatly.
 
 ## Media and files
 
 - [kolay-xlsx-stream-laravel](https://crates.io/crates/kolay-xlsx-stream-laravel) - Integration for kolay-xlsx-stream: stream XLSX exports as downloads or to a disk (S3 multipart), constant memory. [Repository](https://github.com/turgutahmet/kolay-xlsx-stream-rs). By turgutahmet.
-- [laravel-ffmpeg](https://crates.io/crates/laravel-ffmpeg) - FFmpeg with FFprobe support. [Repository](https://github.com/protonemedia/laravel-rust-ffmpeg). By pascalbaljet.
-- [spatie-laravel-medialibrary](https://crates.io/crates/spatie-laravel-medialibrary) - Associate files and image conversions with application models. [Repository](https://github.com/spatie/laravel-medialibrary-rust). By freekmurze.
-- [spatie-laravel-og-image](https://crates.io/crates/spatie-laravel-og-image) - Generate Open Graph images from HTML templates. [Repository](https://github.com/spatie/laravel-og-image-rust). By freekmurze.
-- [spatie-laravel-pdf](https://crates.io/crates/spatie-laravel-pdf) - Create PDFs from HTML and application views. [Repository](https://github.com/spatie/laravel-pdf-rust). By freekmurze.
+- [laravel-ffmpeg](https://crates.io/crates/laravel-ffmpeg) - FFmpeg with FFprobe support. [Repository](https://github.com/protonemedia/laravel-rust-ffmpeg). By protonemedia.
+- [spatie-laravel-medialibrary](https://crates.io/crates/spatie-laravel-medialibrary) - Associate files and image conversions with application models. [Repository](https://github.com/spatie/laravel-medialibrary-rust). By spatie.
+- [spatie-laravel-og-image](https://crates.io/crates/spatie-laravel-og-image) - Generate Open Graph images from HTML templates. [Repository](https://github.com/spatie/laravel-og-image-rust). By spatie.
+- [spatie-laravel-pdf](https://crates.io/crates/spatie-laravel-pdf) - Create PDFs from HTML and application views. [Repository](https://github.com/spatie/laravel-pdf-rust). By spatie.
 - [typst-laravel](https://crates.io/crates/typst-laravel) - Typst PDFs and images rendered in-process, without Chrome. [Repository](https://github.com/doganarif/typst-laravel). By doganarif.
 
 ## Admin and UI
 
 - [april-ui-rust](https://crates.io/crates/april-ui-rust) - April UI components for Laravel Rust and MiniJinja. [Repository](https://github.com/yungifez/april-ui-rust). By yungifez.
-- [spatie-laravel-markdown](https://crates.io/crates/spatie-laravel-markdown) - Render Markdown with heading anchors and highlighted code. [Repository](https://github.com/spatie/laravel-markdown-rust). By freekmurze.
+- [spatie-laravel-markdown](https://crates.io/crates/spatie-laravel-markdown) - Render Markdown with heading anchors and highlighted code. [Repository](https://github.com/spatie/laravel-markdown-rust). By spatie.
 
 ## Deployment and hosting
 
-- [brewless-laravel](https://crates.io/crates/brewless-laravel) - Runs a Laravel Rust application on Brewless: release, schedule and queue routes, trust in the edge, edge caching and mail over SMTP. [Repository](https://github.com/brewless/laravel-rust). By Jaspur.
+- [brewless-laravel](https://crates.io/crates/brewless-laravel) - Runs a Laravel Rust application on Brewless: release, schedule and queue routes, trust in the edge, edge caching and mail over SMTP. [Repository](https://github.com/brewless/laravel-rust). By brewless.
 - [oxidize-laravel](https://crates.io/crates/oxidize-laravel) - Run a Laravel PHP app and a Laravel Rust app side by side, and move routes to Rust one at a time. [Repository](https://github.com/jakub-lipinski/oxidize-for-laravel). By jakub-lipinski.
 
 ## Developer tools and testing
 
 - [laravel-docs](https://crates.io/crates/laravel-docs) - A documentation site and API reference: Markdown guides, an OpenAPI document built from your routes, and plain-text pages for AI agents. [Repository](https://github.com/RanaMoizHaider/laravel-docs). By RanaMoizHaider.
 - [laravel-rust-lens](https://crates.io/crates/laravel-rust-lens) - Extensible developer inspector toolbar. [Repository](https://github.com/CodeWithDennis/laravel-rust-lens). By CodeWithDennis.
-- [spatie-laravel-package-tools](https://crates.io/crates/spatie-laravel-package-tools) - Tools for creating Laravel Rust packages. [Repository](https://github.com/spatie/laravel-package-tools-rust). By freekmurze.
+- [spatie-laravel-package-tools](https://crates.io/crates/spatie-laravel-package-tools) - Tools for creating Laravel Rust packages. [Repository](https://github.com/spatie/laravel-package-tools-rust). By spatie.
 
 ## Observability
 
-- [flareapp-laravel](https://crates.io/crates/flareapp-laravel) - Connects Flare to Laravel Rust: errors, logs and traces. [Repository](https://github.com/spatie/flare-client-rust). By freekmurze.
+- [flareapp-laravel](https://crates.io/crates/flareapp-laravel) - Connects Flare to Laravel Rust: errors, logs and traces. [Repository](https://github.com/spatie/flare-client-rust). By spatie.
 - [laravel-log-viewer](https://crates.io/crates/laravel-log-viewer) - A log viewer. [Repository](https://github.com/RanaMoizHaider/laravel-log-viewer). By RanaMoizHaider.
-- [simplestats-laravel-rust-client](https://crates.io/crates/simplestats-laravel-rust-client) - Server-side SimpleStats analytics: visitors, registrations, logins, payments and page views. [Repository](https://github.com/simplestats-io/laravel-rust-client). By Sairahcaz.
-- [spatie-laravel-analytics](https://crates.io/crates/spatie-laravel-analytics) - Retrieve Google Analytics data. [Repository](https://github.com/spatie/laravel-analytics-rust). By freekmurze.
-- [spatie-laravel-health](https://crates.io/crates/spatie-laravel-health) - Application health checks, history, notifications and monitoring endpoints. [Repository](https://github.com/spatie/laravel-health-rust). By freekmurze.
-- [spatie-laravel-schedule-monitor](https://crates.io/crates/spatie-laravel-schedule-monitor) - Monitor scheduled tasks. [Repository](https://github.com/spatie/laravel-schedule-monitor-rust). By freekmurze.
+- [simplestats-laravel-rust-client](https://crates.io/crates/simplestats-laravel-rust-client) - Server-side SimpleStats analytics: visitors, registrations, logins, payments and page views. [Repository](https://github.com/simplestats-io/laravel-rust-client). By simplestats-io.
+- [spatie-laravel-analytics](https://crates.io/crates/spatie-laravel-analytics) - Retrieve Google Analytics data. [Repository](https://github.com/spatie/laravel-analytics-rust). By spatie.
+- [spatie-laravel-health](https://crates.io/crates/spatie-laravel-health) - Application health checks, history, notifications and monitoring endpoints. [Repository](https://github.com/spatie/laravel-health-rust). By spatie.
+- [spatie-laravel-schedule-monitor](https://crates.io/crates/spatie-laravel-schedule-monitor) - Monitor scheduled tasks. [Repository](https://github.com/spatie/laravel-schedule-monitor-rust). By spatie.
 
 ## Other
 
-- [atoms-callbacks](https://crates.io/crates/atoms-callbacks) - Signed Atoms callbacks, nonce storage and typed jobs. [Repository](https://github.com/AtomsPHP/atoms). By dabernathy89.
-- [atoms-laravel](https://crates.io/crates/atoms-laravel) - Atoms service provider and HTTP transport. [Repository](https://github.com/AtomsPHP/atoms). By dabernathy89.
-- [durable-workflow-laravel](https://crates.io/crates/durable-workflow-laravel) - Integration for the Durable Workflow Rust SDK. [Repository](https://github.com/durable-workflow/sdk-rust). By rmcdaniel.
+- [atoms-callbacks](https://crates.io/crates/atoms-callbacks) - Signed Atoms callbacks, nonce storage and typed jobs. [Repository](https://github.com/AtomsPHP/atoms). By AtomsPHP.
+- [atoms-laravel](https://crates.io/crates/atoms-laravel) - Atoms service provider and HTTP transport. [Repository](https://github.com/AtomsPHP/atoms). By AtomsPHP.
+- [durable-workflow-laravel](https://crates.io/crates/durable-workflow-laravel) - Integration for the Durable Workflow Rust SDK. [Repository](https://github.com/durable-workflow/sdk-rust). By durable-workflow.
 - [laravel-localization](https://crates.io/crates/laravel-localization) - Translations, ICU plural rules, locale detection, localized validation messages and translated routes. [Repository](https://github.com/RanaMoizHaider/laravel-localization). By RanaMoizHaider.
 - [laravel-toon-rust](https://crates.io/crates/laravel-toon-rust) - Encode and decode TOON (Token-Oriented Object Notation) v4.1, a compact alternative to JSON. [Repository](https://github.com/mischasigtermans/laravel-toon-rust). By mischasigtermans.
 - [laravel-user-agent-rust](https://crates.io/crates/laravel-user-agent-rust) - Browser, platform, device and robot detection from the user agent. [Repository](https://github.com/mischasigtermans/laravel-user-agent-rust). By mischasigtermans.
-- [spatie-laravel-feed](https://crates.io/crates/spatie-laravel-feed) - Generate Atom, RSS and JSON feeds. [Repository](https://github.com/spatie/laravel-feed-rust). By freekmurze.
-- [spatie-laravel-missing-page-redirector](https://crates.io/crates/spatie-laravel-missing-page-redirector) - Redirect missing pages. [Repository](https://github.com/spatie/laravel-missing-page-redirector-rust). By freekmurze.
-- [spatie-laravel-responsecache](https://crates.io/crates/spatie-laravel-responsecache) - Cache HTTP responses with configurable profiles. [Repository](https://github.com/spatie/laravel-responsecache-rust). By freekmurze.
-- [spatie-laravel-site-search](https://crates.io/crates/spatie-laravel-site-search) - Search the rendered pages of your site. [Repository](https://github.com/spatie/laravel-site-search-rust). By freekmurze.
-- [spatie-laravel-sitemap](https://crates.io/crates/spatie-laravel-sitemap) - Create and generate XML sitemaps. [Repository](https://github.com/spatie/laravel-sitemap-rust). By freekmurze.
+- [spatie-laravel-feed](https://crates.io/crates/spatie-laravel-feed) - Generate Atom, RSS and JSON feeds. [Repository](https://github.com/spatie/laravel-feed-rust). By spatie.
+- [spatie-laravel-missing-page-redirector](https://crates.io/crates/spatie-laravel-missing-page-redirector) - Redirect missing pages. [Repository](https://github.com/spatie/laravel-missing-page-redirector-rust). By spatie.
+- [spatie-laravel-responsecache](https://crates.io/crates/spatie-laravel-responsecache) - Cache HTTP responses with configurable profiles. [Repository](https://github.com/spatie/laravel-responsecache-rust). By spatie.
+- [spatie-laravel-site-search](https://crates.io/crates/spatie-laravel-site-search) - Search the rendered pages of your site. [Repository](https://github.com/spatie/laravel-site-search-rust). By spatie.
+- [spatie-laravel-sitemap](https://crates.io/crates/spatie-laravel-sitemap) - Create and generate XML sitemaps. [Repository](https://github.com/spatie/laravel-sitemap-rust). By spatie.
 
 ## Articles and announcements
 
