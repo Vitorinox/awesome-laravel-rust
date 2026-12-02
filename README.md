@@ -55,7 +55,9 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 
 ## Database and models
 
+- [laravel-activitylog](https://crates.io/crates/laravel-activitylog) - Log the activity of your users and models: a port of spatie/laravel-activitylog. [Repository](https://github.com/rivervo/laravel-activitylog). By rivervo.
 - [laravel-approvals](https://crates.io/crates/laravel-approvals) - Approval workflows for models: capture a pending change, gate it behind N approvers and disapprovers, and apply the diff once approved. [Repository](https://github.com/reynotech/laravel-approvals-rust). By reynotech.
+- [laravel-backup](https://crates.io/crates/laravel-backup) - Back up the files and databases of your application: a port of spatie/laravel-backup. [Repository](https://github.com/rivervo/laravel-backup). By rivervo.
 - [laravel-casts](https://crates.io/crates/laravel-casts) - Eloquent-style attribute casts for models: DateCast and DateTimeCast read, write and serialize a date column in a PHP format. [Repository](https://github.com/reynotech/laravel-casts-rust). By reynotech.
 - [laravel-cross-model-search](https://crates.io/crates/laravel-cross-model-search) - Search several models at once and get one ordered, paginated list of mixed models. [Repository](https://github.com/protonemedia/laravel-rust-cross-model-search). By protonemedia.
 - [laravel-money](https://crates.io/crates/laravel-money) - A currency-safe Money type with database columns, validation and template formatting. [Repository](https://github.com/RanaMoizHaider/laravel-money). By RanaMoizHaider.
@@ -74,8 +76,11 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 ## Auth and security
 
 - [laravel-cloudflare-zero-trust](https://crates.io/crates/laravel-cloudflare-zero-trust) - Cloudflare Access (Zero Trust) authentication. [Repository](https://github.com/returnearly/laravel-rust-cloudflare-zero-trust). By returnearly.
+- [laravel-fortify](https://crates.io/crates/laravel-fortify) - Frontend agnostic authentication backend: a port of Laravel Fortify. [Repository](https://github.com/rivervo/laravel-fortify). By rivervo.
+- [laravel-permission](https://crates.io/crates/laravel-permission) - Roles and permissions: a port of spatie/laravel-permission. [Repository](https://github.com/rivervo/laravel-permission). By rivervo.
 - [laravel-rust-disposable-email](https://crates.io/crates/laravel-rust-disposable-email) - Detect and block disposable email addresses. [Repository](https://github.com/eramitgupta/laravel-rust-disposable-email). By eramitgupta.
 - [laravel-rust-pbac](https://crates.io/crates/laravel-rust-pbac) - Policy-based access control: roles, permissions, organisation-scoped authorization and decision traces. [Repository](https://github.com/kirchDev/laravel-rust-pbac). By kirchDev.
+- [laravel-sanctum](https://crates.io/crates/laravel-sanctum) - API tokens and SPA cookie authentication: a port of Laravel Sanctum. [Repository](https://github.com/rivervo/laravel-sanctum). By rivervo.
 - [laravel-two-factor-rust](https://crates.io/crates/laravel-two-factor-rust) - Two-factor authentication with one-time codes from an authenticator app. [Repository](https://github.com/mischasigtermans/laravel-two-factor-rust). By mischasigtermans.
 - [laravel-xss-protection](https://crates.io/crates/laravel-xss-protection) - Middleware that sanitizes request input against cross-site scripting. [Repository](https://github.com/protonemedia/laravel-rust-xss-protection). By protonemedia.
 - [oauth-provider-laravel](https://crates.io/crates/oauth-provider-laravel) - An OAuth 2.1 authorization server: MCP authorization, consent, tokens and a request guard, on oauth-provider. [Repository](https://github.com/DocSpring/oauth-provider-laravel-rs). By DocSpring.
@@ -85,12 +90,15 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 
 ## Payments
 
+- [laravel-cashier](https://crates.io/crates/laravel-cashier) - Cashier for Stripe, ported to Laravel Rust: subscriptions, payment methods, Checkout, charges, invoices, and webhooks. [Repository](https://github.com/rivervo/laravel-cashier). By rivervo.
+- [laravel-cashier-paddle](https://crates.io/crates/laravel-cashier-paddle) - Paddle Billing subscriptions, checkouts, and webhooks: a port of Laravel Cashier Paddle. [Repository](https://github.com/rivervo/laravel-cashier-paddle). By rivervo.
 - [spatie-laravel-stripe-webhooks](https://crates.io/crates/spatie-laravel-stripe-webhooks) - Handle Stripe webhooks. [Repository](https://github.com/spatie/laravel-stripe-webhooks-rust). By spatie.
 - [vatly-laravel-rust](https://crates.io/crates/vatly-laravel-rust) - Vatly billing: a service provider, database-backed billing records, a verified webhook route and a Billable trait. [Repository](https://github.com/vatly/vatly-rust). By vatly.
 
 ## Media and files
 
 - [kolay-xlsx-stream-laravel](https://crates.io/crates/kolay-xlsx-stream-laravel) - Integration for kolay-xlsx-stream: stream XLSX exports as downloads or to a disk (S3 multipart), constant memory. [Repository](https://github.com/turgutahmet/kolay-xlsx-stream-rs). By turgutahmet.
+- [laravel-excel](https://crates.io/crates/laravel-excel) - Excel, CSV and ODS exports and imports: a port of Laravel Excel (maatwebsite/excel). [Repository](https://github.com/rivervo/laravel-excel). By rivervo.
 - [laravel-ffmpeg](https://crates.io/crates/laravel-ffmpeg) - FFmpeg with FFprobe support. [Repository](https://github.com/protonemedia/laravel-rust-ffmpeg). By protonemedia.
 - [spatie-laravel-medialibrary](https://crates.io/crates/spatie-laravel-medialibrary) - Associate files and image conversions with application models. [Repository](https://github.com/spatie/laravel-medialibrary-rust). By spatie.
 - [spatie-laravel-og-image](https://crates.io/crates/spatie-laravel-og-image) - Generate Open Graph images from HTML templates. [Repository](https://github.com/spatie/laravel-og-image-rust). By spatie.
@@ -102,6 +110,8 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [april-ui-rust](https://crates.io/crates/april-ui-rust) - April UI components for Laravel Rust and MiniJinja. [Repository](https://github.com/yungifez/april-ui-rust). By yungifez.
 - [laravel-rust-admin](https://crates.io/crates/laravel-rust-admin) - Admin panel framework: auto-generated CRUD tables, forms, actions, and dashboard widgets from your models. [Repository](https://github.com/n7olkachev/laravel-rust-admin). By n7olkachev.
 - [laravel-rust-tauri](https://crates.io/crates/laravel-rust-tauri) - Build native desktop applications with Laravel Rust and Tauri v2: native windows, tray, menus, dialogs and notifications. [Repository](https://github.com/n7olkachev/laravel-rust-tauri). By n7olkachev.
+- [laravel-rust-ziggy](https://crates.io/crates/laravel-rust-ziggy) - Shares an app's routes with its JavaScript frontend, like Ziggy does for Laravel: a typed route() helper for Inertia apps. [Repository](https://github.com/WentTheFox/laravel-rust-ziggy). By WentTheFox.
+- [laravel-timezones](https://crates.io/crates/laravel-timezones) - Timezone dropdowns: DST-aware timezone lists grouped by continent, a select view, and validation rules. [Repository](https://github.com/Baspa/laravel-timezones-rs). By Baspa.
 - [prezet](https://crates.io/crates/prezet) - Typed collections of MDX pages for Laravel Rust applications. By benbjurstrom.
 - [spatie-laravel-markdown](https://crates.io/crates/spatie-laravel-markdown) - Render Markdown with heading anchors and highlighted code. [Repository](https://github.com/spatie/laravel-markdown-rust). By spatie.
 
@@ -114,15 +124,20 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 
 - [fusion-stack-laravel-rust](https://crates.io/crates/fusion-stack-laravel-rust) - Fusion Stack: versioned, documented JSON APIs with standard errors. [Repository](https://github.com/fusion-stack/framework). By fusion-stack.
 - [laravel-docs](https://crates.io/crates/laravel-docs) - A documentation site and API reference: Markdown guides, an OpenAPI document built from your routes, and plain-text pages for AI agents. [Repository](https://github.com/RanaMoizHaider/laravel-docs). By RanaMoizHaider.
+- [laravel-mcp](https://crates.io/crates/laravel-mcp) - Model Context Protocol servers for Laravel Rust applications: a port of Laravel MCP. [Repository](https://github.com/rivervo/laravel-mcp). By rivervo.
 - [laravel-rust-debugbar](https://crates.io/crates/laravel-rust-debugbar) - A debug bar: requests, queries, logs, timeline, and Inertia visits. [Repository](https://github.com/eznix86/laravel-rust-debugbar). By eznix86.
 - [laravel-rust-lens](https://crates.io/crates/laravel-rust-lens) - Extensible developer inspector toolbar. [Repository](https://github.com/CodeWithDennis/laravel-rust-lens). By CodeWithDennis.
 - [laravel-rust-studio](https://crates.io/crates/laravel-rust-studio) - See what a running application did: requests with their queries, errors with their source lines, mail, queued jobs, and durable workflows. In the browser, and for coding agents over MCP. [Repository](https://github.com/n7olkachev/laravel-rust-studio). By n7olkachev.
+- [snapshot-testing-laravel](https://crates.io/crates/snapshot-testing-laravel) - Snapshot testing: browser screenshots plus HTML, JSON and text snapshots, with optional VisualCI review. [Repository](https://github.com/DocSpring/snapshot-testing-laravel-rs). By DocSpring.
 - [spatie-laravel-package-tools](https://crates.io/crates/spatie-laravel-package-tools) - Tools for creating Laravel Rust packages. [Repository](https://github.com/spatie/laravel-package-tools-rust). By spatie.
 
 ## Observability
 
+- [flareapp](https://crates.io/crates/flareapp) - Report errors, logs and traces from Rust applications to Flare. [Repository](https://github.com/spatie/flare-client-rust). By spatie.
 - [flareapp-laravel](https://crates.io/crates/flareapp-laravel) - Connects Flare to Laravel Rust: errors, logs and traces. [Repository](https://github.com/spatie/flare-client-rust). By spatie.
+- [laravel-health](https://crates.io/crates/laravel-health) - Monitor the health of your application: a port of spatie/laravel-health. [Repository](https://github.com/rivervo/laravel-health). By rivervo.
 - [laravel-log-viewer](https://crates.io/crates/laravel-log-viewer) - A log viewer. [Repository](https://github.com/RanaMoizHaider/laravel-log-viewer). By RanaMoizHaider.
+- [laravel-queue-dashboard](https://crates.io/crates/laravel-queue-dashboard) - A dashboard for queues: throughput, run times, failed jobs, retries and workers, on every queue driver. [Repository](https://github.com/MeysamRezazadeh/laravel-queue-dashboard). By MeysamRezazadeh.
 - [simplestats-laravel-rust-client](https://crates.io/crates/simplestats-laravel-rust-client) - Server-side SimpleStats analytics: visitors, registrations, logins, payments and page views. [Repository](https://github.com/simplestats-io/laravel-rust-client). By simplestats-io.
 - [spatie-laravel-analytics](https://crates.io/crates/spatie-laravel-analytics) - Retrieve Google Analytics data. [Repository](https://github.com/spatie/laravel-analytics-rust). By spatie.
 - [spatie-laravel-health](https://crates.io/crates/spatie-laravel-health) - Application health checks, history, notifications and monitoring endpoints. [Repository](https://github.com/spatie/laravel-health-rust). By spatie.
@@ -136,9 +151,12 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [durable-workflow-laravel](https://crates.io/crates/durable-workflow-laravel) - Integration for the Durable Workflow Rust SDK. [Repository](https://github.com/durable-workflow/sdk-rust). By durable-workflow.
 - [laracrust-rut](https://crates.io/crates/laracrust-rut) - Tools to parse, validate and generate Chilean RUT. [Repository](https://github.com/Laracrust/Rut). By Laracrust.
 - [laraindexnow](https://crates.io/crates/laraindexnow) - IndexNow: tell Bing, Yandex and other search engines a URL changed, the moment it changes. [Repository](https://github.com/edulazaro/laraindexnow-rust). By edulazaro.
+- [laravel-bangladesh-geocode](https://crates.io/crates/laravel-bangladesh-geocode) - Bangladesh administrative divisions and post offices. By devfaysal.
+- [laravel-codicefiscale](https://crates.io/crates/laravel-codicefiscale) - Adapter for the codicefiscale crate. [Repository](https://github.com/robertogallea/laravel-codicefiscale-rs). By robertogallea.
 - [laravel-localization](https://crates.io/crates/laravel-localization) - Translations, ICU plural rules, locale detection, localized validation messages and translated routes. [Repository](https://github.com/RanaMoizHaider/laravel-localization). By RanaMoizHaider.
 - [laravel-phone-rust](https://crates.io/crates/laravel-phone-rust) - Phone number validation, formatting and database columns. [Repository](https://github.com/mischasigtermans/laravel-phone-rust). By mischasigtermans.
 - [laravel-rust-i18n](https://crates.io/crates/laravel-rust-i18n) - ICU MessageFormat localization: JSON catalogs, CLDR plurals, Accept-Language negotiation and a converter for Laravel PHP lang files. [Repository](https://github.com/WentTheFox/laravel-rust-i18n). By WentTheFox.
+- [laravel-sitemap](https://crates.io/crates/laravel-sitemap) - Create sitemaps and sitemap indexes: a port of spatie/laravel-sitemap. [Repository](https://github.com/rivervo/laravel-sitemap). By rivervo.
 - [laravel-toon-rust](https://crates.io/crates/laravel-toon-rust) - Encode and decode TOON (Token-Oriented Object Notation) v4.1, a compact alternative to JSON. [Repository](https://github.com/mischasigtermans/laravel-toon-rust). By mischasigtermans.
 - [laravel-user-agent-rust](https://crates.io/crates/laravel-user-agent-rust) - Browser, platform, device and robot detection from the user agent. [Repository](https://github.com/mischasigtermans/laravel-user-agent-rust). By mischasigtermans.
 - [spatie-laravel-feed](https://crates.io/crates/spatie-laravel-feed) - Generate Atom, RSS and JSON feeds. [Repository](https://github.com/spatie/laravel-feed-rust). By spatie.
