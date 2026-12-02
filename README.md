@@ -40,32 +40,45 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 
 ### Provider drivers
 
+- [bento-laravel](https://crates.io/crates/bento-laravel) - Bento SDK: send transactional email through Bento, track events, and manage subscribers. [Repository](https://github.com/bentonow/bento-laravel-rust-sdk). By bentonow.
 - [lettermint-laravel](https://crates.io/crates/lettermint-laravel) - Lettermint driver: send email, use the Lettermint API and receive verified webhooks. [Repository](https://github.com/lettermint/lettermint-laravel-rust). By lettermint.
+- [postshiba-laravel](https://crates.io/crates/postshiba-laravel) - PostShiba mail driver: send email through PostShiba, call the API, and receive verified delivery webhooks. [Repository](https://github.com/postshiba/postshiba-laravel-rust). By postshiba.
 - [spatie-laravel-mailcoach-mailer](https://crates.io/crates/spatie-laravel-mailcoach-mailer) - Send transactional email using Mailcoach. [Repository](https://github.com/spatie/laravel-mailcoach-mailer-rust). By spatie.
 - [spatie-laravel-mailcoach-sdk](https://crates.io/crates/spatie-laravel-mailcoach-sdk) - Work with the Mailcoach API. [Repository](https://github.com/spatie/laravel-mailcoach-sdk-rust). By spatie.
 
 ## Notifications and messaging
 
+- [activitysmith-laravel](https://crates.io/crates/activitysmith-laravel) - ActivitySmith: send Push Notifications and Live Activities to your iPhone from Laravel notifications, jobs, and handlers. [Repository](https://github.com/ActivitySmithHQ/activitysmith-rust). By ActivitySmithHQ.
 - [spatie-laravel-webhook-client](https://crates.io/crates/spatie-laravel-webhook-client) - Receive webhooks. [Repository](https://github.com/spatie/laravel-webhook-client-rust). By spatie.
 - [spatie-laravel-webhook-server](https://crates.io/crates/spatie-laravel-webhook-server) - Send signed webhooks. [Repository](https://github.com/spatie/laravel-webhook-server-rust). By spatie.
+- [turbo-laravel-rust](https://crates.io/crates/turbo-laravel-rust) - Hotwire Turbo: Turbo Streams, Frames, Drive helpers, and Reverb broadcasting. [Repository](https://github.com/gianargamosa/turbo-laravel-rust). By gianargamosa.
 
 ## Database and models
 
+- [laravel-approvals](https://crates.io/crates/laravel-approvals) - Approval workflows for models: capture a pending change, gate it behind N approvers and disapprovers, and apply the diff once approved. [Repository](https://github.com/reynotech/laravel-approvals-rust). By reynotech.
+- [laravel-casts](https://crates.io/crates/laravel-casts) - Eloquent-style attribute casts for models: DateCast and DateTimeCast read, write and serialize a date column in a PHP format. [Repository](https://github.com/reynotech/laravel-casts-rust). By reynotech.
 - [laravel-cross-model-search](https://crates.io/crates/laravel-cross-model-search) - Search several models at once and get one ordered, paginated list of mixed models. [Repository](https://github.com/protonemedia/laravel-rust-cross-model-search). By protonemedia.
 - [laravel-money](https://crates.io/crates/laravel-money) - A currency-safe Money type with database columns, validation and template formatting. [Repository](https://github.com/RanaMoizHaider/laravel-money). By RanaMoizHaider.
 - [laravel-mongodb](https://crates.io/crates/laravel-mongodb) - MongoDB documents, a typed query builder, and cache, session, queue, auth and validation drivers. [Repository](https://github.com/lewislewin/laravel-mongodb). By lewislewin.
+- [laravel-rust-event-sourcing](https://crates.io/crates/laravel-rust-event-sourcing) - Event sourcing and CQRS: aggregate roots, event store, projections, reactors, snapshots, upcasting, and deterministic state replay. [Repository](https://github.com/n7olkachev/laravel-rust-event-sourcing). By n7olkachev.
+- [laravel-rust-tenancy](https://crates.io/crates/laravel-rust-tenancy) - An unofficial multi-tenancy package: a PostgreSQL database per tenant, checked on every query, failing closed. [Repository](https://github.com/jonobuilds/laravel-rust-tenancy). By jonobuilds.
+- [laravel-schemaless-attributes](https://crates.io/crates/laravel-schemaless-attributes) - A Rust port of spatie/laravel-schemaless-attributes: a JSON column you read and write with dot paths. [Repository](https://github.com/reynotech/laravel-schemaless-attributes-rust). By reynotech.
+- [reynotech-laravel-query-builder-custom](https://crates.io/crates/reynotech-laravel-query-builder-custom) - Advanced string, number, date and select filters, boolean expressions and select helpers on top of spatie-laravel-query-builder. [Repository](https://github.com/reynotech/laravel-query-builder-custom-rust). By reynotech.
 - [spatie-laravel-activitylog](https://crates.io/crates/spatie-laravel-activitylog) - Record application activities and model changes. [Repository](https://github.com/spatie/laravel-activitylog-rust). By spatie.
 - [spatie-laravel-backup](https://crates.io/crates/spatie-laravel-backup) - Back up application files and databases, clean old backups and monitor their health. [Repository](https://github.com/spatie/laravel-backup-rust). By spatie.
 - [spatie-laravel-query-builder](https://crates.io/crates/spatie-laravel-query-builder) - Allowlisted request filters, sorts, includes and sparse fields for relational models. [Repository](https://github.com/spatie/laravel-query-builder-rust). By spatie.
 - [spatie-laravel-tags](https://crates.io/crates/spatie-laravel-tags) - Add tags to your models. [Repository](https://github.com/spatie/laravel-tags-rust). By spatie.
 - [spatie-laravel-translatable](https://crates.io/crates/spatie-laravel-translatable) - JSON-backed model translations. [Repository](https://github.com/spatie/laravel-translatable-rust). By spatie.
+- [tenancy-laravel-rust](https://crates.io/crates/tenancy-laravel-rust) - Multi-tenancy for Laravel Rust applications. [Repository](https://github.com/sitefinitysteve/tenancy-laravel-rust). By sitefinitysteve.
 
 ## Auth and security
 
 - [laravel-cloudflare-zero-trust](https://crates.io/crates/laravel-cloudflare-zero-trust) - Cloudflare Access (Zero Trust) authentication. [Repository](https://github.com/returnearly/laravel-rust-cloudflare-zero-trust). By returnearly.
 - [laravel-rust-disposable-email](https://crates.io/crates/laravel-rust-disposable-email) - Detect and block disposable email addresses. [Repository](https://github.com/eramitgupta/laravel-rust-disposable-email). By eramitgupta.
 - [laravel-rust-pbac](https://crates.io/crates/laravel-rust-pbac) - Policy-based access control: roles, permissions, organisation-scoped authorization and decision traces. [Repository](https://github.com/kirchDev/laravel-rust-pbac). By kirchDev.
+- [laravel-two-factor-rust](https://crates.io/crates/laravel-two-factor-rust) - Two-factor authentication with one-time codes from an authenticator app. [Repository](https://github.com/mischasigtermans/laravel-two-factor-rust). By mischasigtermans.
 - [laravel-xss-protection](https://crates.io/crates/laravel-xss-protection) - Middleware that sanitizes request input against cross-site scripting. [Repository](https://github.com/protonemedia/laravel-rust-xss-protection). By protonemedia.
+- [oauth-provider-laravel](https://crates.io/crates/oauth-provider-laravel) - An OAuth 2.1 authorization server: MCP authorization, consent, tokens and a request guard, on oauth-provider. [Repository](https://github.com/DocSpring/oauth-provider-laravel-rs). By DocSpring.
 - [spatie-laravel-honeypot](https://crates.io/crates/spatie-laravel-honeypot) - Prevent spam submitted through forms. [Repository](https://github.com/spatie/laravel-honeypot-rust). By spatie.
 - [spatie-laravel-permission](https://crates.io/crates/spatie-laravel-permission) - Associate users with roles and permissions. [Repository](https://github.com/spatie/laravel-permission-rust). By spatie.
 - [spatie-laravel-suspicious-login](https://crates.io/crates/spatie-laravel-suspicious-login) - Detect unusual logins and warn your users. [Repository](https://github.com/spatie/laravel-suspicious-login-rust). By spatie.
@@ -87,6 +100,9 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 ## Admin and UI
 
 - [april-ui-rust](https://crates.io/crates/april-ui-rust) - April UI components for Laravel Rust and MiniJinja. [Repository](https://github.com/yungifez/april-ui-rust). By yungifez.
+- [laravel-rust-admin](https://crates.io/crates/laravel-rust-admin) - Admin panel framework: auto-generated CRUD tables, forms, actions, and dashboard widgets from your models. [Repository](https://github.com/n7olkachev/laravel-rust-admin). By n7olkachev.
+- [laravel-rust-tauri](https://crates.io/crates/laravel-rust-tauri) - Build native desktop applications with Laravel Rust and Tauri v2: native windows, tray, menus, dialogs and notifications. [Repository](https://github.com/n7olkachev/laravel-rust-tauri). By n7olkachev.
+- [prezet](https://crates.io/crates/prezet) - Typed collections of MDX pages for Laravel Rust applications. By benbjurstrom.
 - [spatie-laravel-markdown](https://crates.io/crates/spatie-laravel-markdown) - Render Markdown with heading anchors and highlighted code. [Repository](https://github.com/spatie/laravel-markdown-rust). By spatie.
 
 ## Deployment and hosting
@@ -96,8 +112,11 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 
 ## Developer tools and testing
 
+- [fusion-stack-laravel-rust](https://crates.io/crates/fusion-stack-laravel-rust) - Fusion Stack: versioned, documented JSON APIs with standard errors. [Repository](https://github.com/fusion-stack/framework). By fusion-stack.
 - [laravel-docs](https://crates.io/crates/laravel-docs) - A documentation site and API reference: Markdown guides, an OpenAPI document built from your routes, and plain-text pages for AI agents. [Repository](https://github.com/RanaMoizHaider/laravel-docs). By RanaMoizHaider.
+- [laravel-rust-debugbar](https://crates.io/crates/laravel-rust-debugbar) - A debug bar: requests, queries, logs, timeline, and Inertia visits. [Repository](https://github.com/eznix86/laravel-rust-debugbar). By eznix86.
 - [laravel-rust-lens](https://crates.io/crates/laravel-rust-lens) - Extensible developer inspector toolbar. [Repository](https://github.com/CodeWithDennis/laravel-rust-lens). By CodeWithDennis.
+- [laravel-rust-studio](https://crates.io/crates/laravel-rust-studio) - See what a running application did: requests with their queries, errors with their source lines, mail, queued jobs, and durable workflows. In the browser, and for coding agents over MCP. [Repository](https://github.com/n7olkachev/laravel-rust-studio). By n7olkachev.
 - [spatie-laravel-package-tools](https://crates.io/crates/spatie-laravel-package-tools) - Tools for creating Laravel Rust packages. [Repository](https://github.com/spatie/laravel-package-tools-rust). By spatie.
 
 ## Observability
@@ -108,13 +127,18 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [spatie-laravel-analytics](https://crates.io/crates/spatie-laravel-analytics) - Retrieve Google Analytics data. [Repository](https://github.com/spatie/laravel-analytics-rust). By spatie.
 - [spatie-laravel-health](https://crates.io/crates/spatie-laravel-health) - Application health checks, history, notifications and monitoring endpoints. [Repository](https://github.com/spatie/laravel-health-rust). By spatie.
 - [spatie-laravel-schedule-monitor](https://crates.io/crates/spatie-laravel-schedule-monitor) - Monitor scheduled tasks. [Repository](https://github.com/spatie/laravel-schedule-monitor-rust). By spatie.
+- [tailcove](https://crates.io/crates/tailcove) - Send your app's logs to Tailcove: a tracing layer that batches lines and ships them in the background, with a service provider for Laravel Rust. [Repository](https://github.com/tailcove/rust). By tailcove.
 
 ## Other
 
 - [atoms-callbacks](https://crates.io/crates/atoms-callbacks) - Signed Atoms callbacks, nonce storage and typed jobs. [Repository](https://github.com/AtomsPHP/atoms). By AtomsPHP.
 - [atoms-laravel](https://crates.io/crates/atoms-laravel) - Atoms service provider and HTTP transport. [Repository](https://github.com/AtomsPHP/atoms). By AtomsPHP.
 - [durable-workflow-laravel](https://crates.io/crates/durable-workflow-laravel) - Integration for the Durable Workflow Rust SDK. [Repository](https://github.com/durable-workflow/sdk-rust). By durable-workflow.
+- [laracrust-rut](https://crates.io/crates/laracrust-rut) - Tools to parse, validate and generate Chilean RUT. [Repository](https://github.com/Laracrust/Rut). By Laracrust.
+- [laraindexnow](https://crates.io/crates/laraindexnow) - IndexNow: tell Bing, Yandex and other search engines a URL changed, the moment it changes. [Repository](https://github.com/edulazaro/laraindexnow-rust). By edulazaro.
 - [laravel-localization](https://crates.io/crates/laravel-localization) - Translations, ICU plural rules, locale detection, localized validation messages and translated routes. [Repository](https://github.com/RanaMoizHaider/laravel-localization). By RanaMoizHaider.
+- [laravel-phone-rust](https://crates.io/crates/laravel-phone-rust) - Phone number validation, formatting and database columns. [Repository](https://github.com/mischasigtermans/laravel-phone-rust). By mischasigtermans.
+- [laravel-rust-i18n](https://crates.io/crates/laravel-rust-i18n) - ICU MessageFormat localization: JSON catalogs, CLDR plurals, Accept-Language negotiation and a converter for Laravel PHP lang files. [Repository](https://github.com/WentTheFox/laravel-rust-i18n). By WentTheFox.
 - [laravel-toon-rust](https://crates.io/crates/laravel-toon-rust) - Encode and decode TOON (Token-Oriented Object Notation) v4.1, a compact alternative to JSON. [Repository](https://github.com/mischasigtermans/laravel-toon-rust). By mischasigtermans.
 - [laravel-user-agent-rust](https://crates.io/crates/laravel-user-agent-rust) - Browser, platform, device and robot detection from the user agent. [Repository](https://github.com/mischasigtermans/laravel-user-agent-rust). By mischasigtermans.
 - [spatie-laravel-feed](https://crates.io/crates/spatie-laravel-feed) - Generate Atom, RSS and JSON feeds. [Repository](https://github.com/spatie/laravel-feed-rust). By spatie.
