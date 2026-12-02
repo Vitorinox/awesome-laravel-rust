@@ -45,6 +45,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [postshiba-laravel](https://crates.io/crates/postshiba-laravel) - PostShiba mail driver: send email through PostShiba, call the API, and receive verified delivery webhooks. [Repository](https://github.com/postshiba/postshiba-laravel-rust). By postshiba.
 - [spatie-laravel-mailcoach-mailer](https://crates.io/crates/spatie-laravel-mailcoach-mailer) - Send transactional email using Mailcoach. [Repository](https://github.com/spatie/laravel-mailcoach-mailer-rust). By spatie.
 - [spatie-laravel-mailcoach-sdk](https://crates.io/crates/spatie-laravel-mailcoach-sdk) - Work with the Mailcoach API. [Repository](https://github.com/spatie/laravel-mailcoach-sdk-rust). By spatie.
+- [teneo-laravel](https://crates.io/crates/teneo-laravel) - Teneo for Laravel Rust: send email through the Teneo SMTP relay and receive verified delivery events. [Repository](https://github.com/teneo-be/teneo-laravel-rust). By teneo-be.
 
 ## Notifications and messaging
 
