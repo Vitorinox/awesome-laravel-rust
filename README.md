@@ -91,6 +91,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 
 ## Payments
 
+- [facturx-laravel-rust](https://crates.io/crates/facturx-laravel-rust) - French e-invoicing: Factur-X PDF/A-3 invoices checked against EN 16931 and the French rules, sent through a plateforme agréée (AFNOR XP Z12-013), with e-reporting and life-cycle statuses. [Repository](https://github.com/Antoine-Collard/facturx-laravel-rust). By Antoine-Collard.
 - [laravel-cashier](https://crates.io/crates/laravel-cashier) - Cashier for Stripe, ported to Laravel Rust: subscriptions, payment methods, Checkout, charges, invoices, and webhooks. [Repository](https://github.com/rivervo/laravel-cashier). By rivervo.
 - [laravel-cashier-paddle](https://crates.io/crates/laravel-cashier-paddle) - Paddle Billing subscriptions, checkouts, and webhooks: a port of Laravel Cashier Paddle. [Repository](https://github.com/rivervo/laravel-cashier-paddle). By rivervo.
 - [spatie-laravel-stripe-webhooks](https://crates.io/crates/spatie-laravel-stripe-webhooks) - Handle Stripe webhooks. [Repository](https://github.com/spatie/laravel-stripe-webhooks-rust). By spatie.
@@ -175,6 +176,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [Laravel Rust: A New Rust Web Framework From Laravel](https://laravel-news.com/laravel-rust) - Laravel News.
 - [We've brought our packages to Rust](https://spatie.be/blog/weve-brought-our-packages-to-rust) - Spatie.
 - [Laravel Rust support in Flare](https://flareapp.io/blog/laravel-rust-support-in-flare) - Flare.
+- [Factures électroniques depuis Laravel Rust : jusqu'à la plateforme agréée, testé en vrai](https://dev.to/antoinecollard/factures-electroniques-depuis-laravel-rust-jusqua-la-plateforme-agreee-teste-en-vrai-4md5) - DEV Community, 3 December 2026 (in French).
 
 ---
 
