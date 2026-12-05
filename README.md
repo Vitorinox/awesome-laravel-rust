@@ -177,6 +177,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [We've brought our packages to Rust](https://spatie.be/blog/weve-brought-our-packages-to-rust) - Spatie.
 - [Laravel Rust support in Flare](https://flareapp.io/blog/laravel-rust-support-in-flare) - Flare.
 - [Factures électroniques depuis Laravel Rust : jusqu'à la plateforme agréée, testé en vrai](https://dev.to/antoinecollard/factures-electroniques-depuis-laravel-rust-jusqua-la-plateforme-agreee-teste-en-vrai-4md5) - DEV Community, 3 December 2026 (in French).
+- [Laravel Rust benchmarks: every public test, side by side](https://rustlaravel.com/benchmarks/) - rustlaravel.com, updated 5 December 2026.
 
 ---
 
