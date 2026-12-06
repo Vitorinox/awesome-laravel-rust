@@ -124,6 +124,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 
 ## Developer tools and testing
 
+- [cargo-crucible](https://crates.io/crates/cargo-crucible) - One agent-first loop for Laravel for Rust: tests, framework analysis, one report. [Repository](https://github.com/cruciblerust/crucible). By cruciblerust.
 - [fusion-stack-laravel-rust](https://crates.io/crates/fusion-stack-laravel-rust) - Fusion Stack: versioned, documented JSON APIs with standard errors. [Repository](https://github.com/fusion-stack/framework). By fusion-stack.
 - [laravel-docs](https://crates.io/crates/laravel-docs) - A documentation site and API reference: Markdown guides, an OpenAPI document built from your routes, and plain-text pages for AI agents. [Repository](https://github.com/RanaMoizHaider/laravel-docs). By RanaMoizHaider.
 - [laravel-mcp](https://crates.io/crates/laravel-mcp) - Model Context Protocol servers for Laravel Rust applications: a port of Laravel MCP. [Repository](https://github.com/rivervo/laravel-mcp). By rivervo.
