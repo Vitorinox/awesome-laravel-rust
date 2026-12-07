@@ -121,6 +121,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [laravel-timezones](https://crates.io/crates/laravel-timezones) - Timezone dropdowns: DST-aware timezone lists grouped by continent, a select view, and validation rules. [Repository](https://github.com/Baspa/laravel-timezones-rs). By Baspa.
 - [prezet](https://crates.io/crates/prezet) - Typed collections of MDX pages for Laravel Rust applications. By benbjurstrom.
 - [spatie-laravel-markdown](https://crates.io/crates/spatie-laravel-markdown) - Render Markdown with heading anchors and highlighted code. [Repository](https://github.com/spatie/laravel-markdown-rust). By spatie.
+- [unicon-laravel](https://crates.io/crates/unicon-laravel) - Universal icon component for Laravel Rust. [Repository](https://github.com/unicon-rocks/unicon-laravel). By unicon-rocks.
 
 ## Deployment and hosting
 
