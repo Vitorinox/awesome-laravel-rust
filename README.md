@@ -78,6 +78,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 
 - [laravel-cloudflare-zero-trust](https://crates.io/crates/laravel-cloudflare-zero-trust) - Cloudflare Access (Zero Trust) authentication. [Repository](https://github.com/returnearly/laravel-rust-cloudflare-zero-trust). By returnearly.
 - [laravel-fortify](https://crates.io/crates/laravel-fortify) - Frontend agnostic authentication backend: a port of Laravel Fortify. [Repository](https://github.com/rivervo/laravel-fortify). By rivervo.
+- [laravel-passkeys-rust](https://crates.io/crates/laravel-passkeys-rust) - Passkey login without passwords or usernames. [Repository](https://github.com/mischasigtermans/laravel-passkeys-rust). By mischasigtermans.
 - [laravel-permission](https://crates.io/crates/laravel-permission) - Roles and permissions: a port of spatie/laravel-permission. [Repository](https://github.com/rivervo/laravel-permission). By rivervo.
 - [laravel-rust-disposable-email](https://crates.io/crates/laravel-rust-disposable-email) - Detect and block disposable email addresses. [Repository](https://github.com/eramitgupta/laravel-rust-disposable-email). By eramitgupta.
 - [laravel-rust-pbac](https://crates.io/crates/laravel-rust-pbac) - Policy-based access control: roles, permissions, organisation-scoped authorization and decision traces. [Repository](https://github.com/kirchDev/laravel-rust-pbac). By kirchDev.
@@ -102,6 +103,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [kolay-xlsx-stream-laravel](https://crates.io/crates/kolay-xlsx-stream-laravel) - Integration for kolay-xlsx-stream: stream XLSX exports as downloads or to a disk (S3 multipart), constant memory. [Repository](https://github.com/turgutahmet/kolay-xlsx-stream-rs). By turgutahmet.
 - [laravel-excel](https://crates.io/crates/laravel-excel) - Excel, CSV and ODS exports and imports: a port of Laravel Excel (maatwebsite/excel). [Repository](https://github.com/rivervo/laravel-excel). By rivervo.
 - [laravel-ffmpeg](https://crates.io/crates/laravel-ffmpeg) - FFmpeg with FFprobe support. [Repository](https://github.com/protonemedia/laravel-rust-ffmpeg). By protonemedia.
+- [laravel-image-rust](https://crates.io/crates/laravel-image-rust) - Image resizing, cropping and encoding, with a signed URL route. [Repository](https://github.com/mischasigtermans/laravel-image-rust). By mischasigtermans.
 - [spatie-laravel-medialibrary](https://crates.io/crates/spatie-laravel-medialibrary) - Associate files and image conversions with application models. [Repository](https://github.com/spatie/laravel-medialibrary-rust). By spatie.
 - [spatie-laravel-og-image](https://crates.io/crates/spatie-laravel-og-image) - Generate Open Graph images from HTML templates. [Repository](https://github.com/spatie/laravel-og-image-rust). By spatie.
 - [spatie-laravel-pdf](https://crates.io/crates/spatie-laravel-pdf) - Create PDFs from HTML and application views. [Repository](https://github.com/spatie/laravel-pdf-rust). By spatie.
@@ -179,6 +181,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [Laravel Rust support in Flare](https://flareapp.io/blog/laravel-rust-support-in-flare) - Flare.
 - [Factures électroniques depuis Laravel Rust : jusqu'à la plateforme agréée, testé en vrai](https://dev.to/antoinecollard/factures-electroniques-depuis-laravel-rust-jusqua-la-plateforme-agreee-teste-en-vrai-4md5) - DEV Community, 3 December 2026 (in French).
 - [Laravel Rust benchmarks: every public test, side by side](https://rustlaravel.com/benchmarks/) - rustlaravel.com, updated 5 December 2026.
+- [My blog runs on Laravel for Rust, and it still feels like Laravel](https://mischa.sigtermans.me/thought/my-blog-runs-on-laravel-for-rust) - Mischa Sigtermans, 7 December 2026.
 
 ---
 
