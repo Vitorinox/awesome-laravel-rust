@@ -50,6 +50,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 ## Notifications and messaging
 
 - [activitysmith-laravel](https://crates.io/crates/activitysmith-laravel) - ActivitySmith: send Push Notifications and Live Activities to your iPhone from Laravel notifications, jobs, and handlers. [Repository](https://github.com/ActivitySmithHQ/activitysmith-rust). By ActivitySmithHQ.
+- [inertiaui-notifications](https://crates.io/crates/inertiaui-notifications) - Toasts, a notification center, preferences and Web Push for Inertia apps. [Repository](https://github.com/inertiaui/notifications). By inertiaui.
 - [spatie-laravel-webhook-client](https://crates.io/crates/spatie-laravel-webhook-client) - Receive webhooks. [Repository](https://github.com/spatie/laravel-webhook-client-rust). By spatie.
 - [spatie-laravel-webhook-server](https://crates.io/crates/spatie-laravel-webhook-server) - Send signed webhooks. [Repository](https://github.com/spatie/laravel-webhook-server-rust). By spatie.
 - [turbo-laravel-rust](https://crates.io/crates/turbo-laravel-rust) - Hotwire Turbo: Turbo Streams, Frames, Drive helpers, and Reverb broadcasting. [Repository](https://github.com/gianargamosa/turbo-laravel-rust). By gianargamosa.
@@ -112,6 +113,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 ## Admin and UI
 
 - [april-ui-rust](https://crates.io/crates/april-ui-rust) - April UI components for Laravel Rust and MiniJinja. [Repository](https://github.com/yungifez/april-ui-rust). By yungifez.
+- [inertiaui-modal](https://crates.io/crates/inertiaui-modal) - Open routes in Vue and React modals and slideovers, with a base URL for direct visits. [Repository](https://github.com/inertiaui/modal). By inertiaui.
 - [laravel-rust-admin](https://crates.io/crates/laravel-rust-admin) - Admin panel framework: auto-generated CRUD tables, forms, actions, and dashboard widgets from your models. [Repository](https://github.com/n7olkachev/laravel-rust-admin). By n7olkachev.
 - [laravel-rust-tauri](https://crates.io/crates/laravel-rust-tauri) - Build native desktop applications with Laravel Rust and Tauri v2: native windows, tray, menus, dialogs and notifications. [Repository](https://github.com/n7olkachev/laravel-rust-tauri). By n7olkachev.
 - [laravel-rust-ziggy](https://crates.io/crates/laravel-rust-ziggy) - Shares an app's routes with its JavaScript frontend, like Ziggy does for Laravel: a typed route() helper for Inertia apps. [Repository](https://github.com/WentTheFox/laravel-rust-ziggy). By WentTheFox.
