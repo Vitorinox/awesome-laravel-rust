@@ -187,6 +187,8 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [Factures électroniques depuis Laravel Rust : jusqu'à la plateforme agréée, testé en vrai](https://dev.to/antoinecollard/factures-electroniques-depuis-laravel-rust-jusqua-la-plateforme-agreee-teste-en-vrai-4md5) - DEV Community, 3 December 2026 (in French).
 - [Laravel Rust benchmarks: every public test, side by side](https://rustlaravel.com/benchmarks/) - rustlaravel.com, updated 5 December 2026.
 - [My blog runs on Laravel for Rust, and it still feels like Laravel](https://mischa.sigtermans.me/thought/my-blog-runs-on-laravel-for-rust) - Mischa Sigtermans, 7 December 2026.
+- [Laravel Rust stats: downloads, GitHub stars and releases](https://rustlaravel.com/stats/) - rustlaravel.com, updated twice a day.
+- [Laravel Rust vs Loco vs Larust](https://rustlaravel.com/posts/laravel-rust-vs-loco-vs-larust/) - rustlaravel.com, 8 December 2026.
 
 ---
 
