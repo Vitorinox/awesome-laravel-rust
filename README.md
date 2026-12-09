@@ -160,6 +160,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [atoms-callbacks](https://crates.io/crates/atoms-callbacks) - Signed Atoms callbacks, nonce storage and typed jobs. [Repository](https://github.com/AtomsPHP/atoms). By AtomsPHP.
 - [atoms-laravel](https://crates.io/crates/atoms-laravel) - Atoms service provider and HTTP transport. [Repository](https://github.com/AtomsPHP/atoms). By AtomsPHP.
 - [durable-workflow-laravel](https://crates.io/crates/durable-workflow-laravel) - Integration for the Durable Workflow Rust SDK. [Repository](https://github.com/durable-workflow/sdk-rust). By durable-workflow.
+- [embed-kit](https://crates.io/crates/embed-kit) - Get the information of any web page (oEmbed, Open Graph, Twitter Cards, JSON-LD, HTML), on its own or in Laravel Rust. A port of php-embed/Embed 4.8.0. [Repository](https://github.com/php-embed/embed-rs). By php-embed.
 - [laracrust-rut](https://crates.io/crates/laracrust-rut) - Tools to parse, validate and generate Chilean RUT. [Repository](https://github.com/Laracrust/Rut). By Laracrust.
 - [laraindexnow](https://crates.io/crates/laraindexnow) - IndexNow: tell Bing, Yandex and other search engines a URL changed, the moment it changes. [Repository](https://github.com/edulazaro/laraindexnow-rust). By edulazaro.
 - [laravel-bangladesh-geocode](https://crates.io/crates/laravel-bangladesh-geocode) - Bangladesh administrative divisions and post offices. By devfaysal.
